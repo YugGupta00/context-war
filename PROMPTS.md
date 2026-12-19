@@ -1,5 +1,9 @@
 # PROMPTS.md — Engineering & Prompt Iteration Log
 
+> **Live Deployment (Vercel):** `https://context-war-puce.vercel.app/`  
+> **API Endpoint:** `POST https://context-war-puce.vercel.app/api/context-war`  
+> **Release Tag:** `v1.0.0` *(auto-deployed from `main` on Vercel)* · **Baseline Engine Commit:** `4e881b6`
+
 This document records the real engineering evolution of **Context War — Campus Placement Eligibility Audit Agent**, covering architecture design, security/edge-case hardening, live model discovery, burst resilience, F1 evidence prompt tuning, and verified live benchmark scores.
 
 ---

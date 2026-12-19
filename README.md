@@ -1,8 +1,8 @@
 # Context War — Campus Placement Eligibility Audit Agent
 
-> **Live Deployment (Vercel):** `https://<your-project>.vercel.app` *(replace after deploy)*  
-> **API Endpoint:** `POST https://<your-project>.vercel.app/api/context-war`  
-> **Deployed Commit Tag:** `v1.0.0`  
+> **Live Deployment (Vercel):** `https://context-war-puce.vercel.app/`  
+> **API Endpoint:** `POST https://context-war-puce.vercel.app/api/context-war`  
+> **Deployed Release Tag:** `v1.0.0` *(auto-deployed from `main` on Vercel)* · **Baseline Engine Commit:** `4e881b6`  
 > **Live Benchmark Score:** **1,000 / 1,000 (10/10 — 100%)** · **Strict Keys:** PASS · **Warm LRU Cache:** `6–7 ms`
 
 > **Pre-built Disclosure:** 100% built from scratch during the hackathon; zero pre-built starter templates or external datasets.
